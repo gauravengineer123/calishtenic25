@@ -1,0 +1,305 @@
+/* Diet Plan Component Styles */
+.diet-plan-section {
+  background-color: #f9f9f9;
+  padding: 4rem 1rem;
+}
+
+.diet-plan-container {
+  max-width: 760px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.diet-plan-section .section-header h2 {
+  font-size: 2rem;
+  font-weight: 800;
+  color: #171717;
+  margin-bottom: 0.5rem;
+}
+
+.diet-plan-section .section-subtitle {
+  font-size: 1rem;
+  color: rgba(23, 23, 23, 0.72);
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+/* Quiz Steps */
+.quiz-step {
+  display: none;
+  width: 100%;
+  animation: fadeIn 0.5s ease;
+}
+
+.quiz-step.active {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.quiz-title {
+  font-size: 1.75rem;
+  font-weight: 800;
+  color: #171717;
+  text-align: center;
+}
+
+.quiz-subtitle {
+  font-size: 1rem;
+  color: rgba(23, 23, 23, 0.72);
+  text-align: center;
+}
+
+/* Options Grid */
+.options-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+  width: 100%;
+}
+
+.diet-card {
+  background: #ffffff;
+  border: 2px solid #e5e7eb;
+  border-radius: 16px;
+  padding: 1.2rem;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.8rem;
+}
+
+.diet-card:hover {
+  border-color: #df4142;
+  transform: translateY(-4px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+}
+
+.diet-card-img {
+  width: 100%;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+/* Input Group */
+.diet-input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+  width: 100%;
+}
+
+.diet-input {
+  width: 100%;
+  padding: 1rem;
+  border: 2px solid #e5e7eb;
+  border-radius: 16px;
+  font-size: 1rem;
+  outline: none;
+}
+
+.diet-input:focus {
+  border-color: #df4142;
+}
+
+/* Buttons */
+.diet-btn {
+  width: 100%;
+  padding: 1rem;
+  border-radius: 50px;
+  border: none;
+  font-weight: 700;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.diet-btn-primary {
+  background: #df4142;
+  color: white;
+  box-shadow: 0 4px 15px rgba(223, 65, 66, 0.3);
+}
+
+.diet-btn-primary:hover {
+  background: #c03233;
+}
+
+.diet-btn-back {
+  background: none;
+  border: none;
+  margin-top: 1rem;
+  color: rgba(23, 23, 23, 0.72);
+  cursor: pointer;
+}
+
+/* Result Page */
+.result-page {
+  display: none;
+  width: 100%;
+  animation: slideUp 0.6s ease-out;
+}
+
+.result-page.active {
+  display: block;
+}
+
+.result-header {
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+.result-header h1 {
+  color: #3c8786;
+  font-size: 2.2rem;
+  margin-bottom: 0.5rem;
+}
+
+.diet-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  background: #f7f7f7;
+  border: 1px solid #e5e7eb;
+  padding: 0.5rem 0.8rem;
+  border-radius: 999px;
+  font-size: 0.9rem;
+  color: rgba(23, 23, 23, 0.72);
+}
+
+.diet-flex-row {
+  display: flex;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-top: 0.6rem;
+}
+
+/* Graph Container */
+.graph-container {
+  background: #ffffff;
+  padding: 1.2rem;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+  margin-bottom: 1.2rem;
+  position: relative;
+  height: 300px;
+}
+
+/* Diet Section */
+.diet-info-section {
+  background: #ffffff;
+  padding: 1.5rem;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+  margin-bottom: 1.2rem;
+}
+
+.diet-info-section h3 {
+  color: #df4142;
+  margin-bottom: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 1.1rem;
+}
+
+.diet-list {
+  list-style: none;
+}
+
+.diet-list li {
+  padding: 0.9rem 0;
+  border-bottom: 1px solid #f0f0f0;
+  display: flex;
+  justify-content: space-between;
+}
+
+/* Exercise Grid */
+.exercise-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.exercise-card {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 16px;
+  padding: 1rem;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.04);
+}
+
+.exercise-card h4 {
+  font-size: 1.05rem;
+  margin-bottom: 0.6rem;
+  color: #171717;
+}
+
+.exercise-card p {
+  font-size: 0.92rem;
+  color: rgba(23, 23, 23, 0.72);
+  line-height: 1.4;
+}
+
+/* Loading Box */
+.loading-box {
+  display: none;
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  padding: 1rem;
+  border-radius: 16px;
+  width: 100%;
+  margin-bottom: 1rem;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+  text-align: center;
+  color: rgba(23, 23, 23, 0.72);
+}
+
+.loading-box.active {
+  display: block;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .options-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .result-header h1 {
+    font-size: 1.8rem;
+  }
+  
+  .quiz-title {
+    font-size: 1.5rem;
+  }
+}
